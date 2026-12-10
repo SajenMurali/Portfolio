@@ -1,5 +1,4 @@
 # Ex01 Portfolio
-## Date: 03/03/2025
 
 ## AIM
 To create a Portfolio using HTML and CSS.
